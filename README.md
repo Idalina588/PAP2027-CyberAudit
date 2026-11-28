@@ -1,222 +1,269 @@
-# CyberAudit
+# 🛡️ CyberAudit
+
 ### Plataforma Desktop de Auditoria de Segurança e Gestão de Vulnerabilidades
 
-**Projeto de Prova de Aptidão Profissional (PAP) — 2027**
+<p align="center">
+  <img src="caminho/para/logotipo.png" alt="CyberAudit Logo" width="220">
+</p>
 
-## 1. Apresentação do Projeto
+<p align="center">
+  <strong>Analyze. Assess. Secure.</strong>
+</p>
 
-O **CyberAudit** é um projeto que consiste no desenvolvimento de uma aplicação desktop destinada à auditoria de segurança informática e à gestão de vulnerabilidades em aplicações e sistemas.
+<p align="center">
+  Uma plataforma centralizada para analisar aplicações, identificar vulnerabilidades, avaliar riscos e acompanhar a sua resolução.
+</p>
 
-A aplicação pretende disponibilizar uma plataforma centralizada que permita analisar diferentes tipos de aplicações, identificar possíveis vulnerabilidades, avaliar os riscos associados e acompanhar o processo de correção dos problemas encontrados.
+<p align="center">
+  ![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)
+  ![PySide6](https://img.shields.io/badge/Interface-PySide6-41CD52?logo=qt&logoColor=white)
+  ![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite&logoColor=white)
+  ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
+  ![Project](https://img.shields.io/badge/PAP-2027-blue)
+</p>
 
-O CyberAudit será desenvolvido para funcionar em Windows, macOS e Linux, através de uma interface gráfica própria, sem necessidade de utilização de um navegador de Internet.
+---
 
-## 2. Objetivos do Projeto
+## 📌 Índice
 
-O principal objetivo do CyberAudit é facilitar o processo de identificação, análise e gestão de vulnerabilidades de segurança.
+- [Sobre o Projeto](#-sobre-o-projeto)
+- [Objetivos](#-objetivos)
+- [Aplicações Suportadas](#-aplicações-suportadas)
+- [Funcionalidades](#-funcionalidades)
+- [Motores de Análise](#-motores-de-análise)
+- [Ferramentas Integradas](#-ferramentas-integradas)
+- [Tecnologias](#-tecnologias)
+- [Arquitetura](#-arquitetura)
+- [Segurança](#-segurança)
+- [Plano de Desenvolvimento](#-plano-de-desenvolvimento)
+- [Resultado Esperado](#-resultado-esperado)
 
-Entre os objetivos específicos encontram-se:
+---
+
+## 🔍 Sobre o Projeto
+
+O **CyberAudit** é um projeto de desenvolvimento de uma aplicação desktop dedicada à auditoria de segurança informática e à gestão de vulnerabilidades em aplicações e sistemas.
+
+O objetivo é criar uma plataforma que centralize diferentes processos de análise de segurança, permitindo identificar possíveis vulnerabilidades, avaliar os riscos associados e acompanhar a resolução dos problemas encontrados.
+
+A aplicação será desenvolvida para funcionar em **Windows, macOS e Linux**, através de uma interface gráfica própria, sem necessidade de utilização de um navegador de Internet.
+
+O projeto será desenvolvido no âmbito da **Prova de Aptidão Profissional (PAP) de 2027**.
+
+## 🎯 Objetivos
+
+O CyberAudit pretende:
 
 - Desenvolver uma aplicação desktop intuitiva e de fácil utilização.
 - Permitir a gestão de organizações e utilizadores.
 - Implementar um sistema de autenticação seguro.
-- Permitir o registo e a gestão de aplicações e sistemas.
-- Integrar ferramentas de análise de segurança.
+- Registar e gerir diferentes aplicações e sistemas.
+- Integrar ferramentas externas de análise de segurança.
 - Identificar e classificar vulnerabilidades.
-- Apresentar recomendações para a resolução dos problemas identificados.
-- Acompanhar o estado das vulnerabilidades ao longo do tempo.
+- Apresentar recomendações para a resolução dos problemas.
+- Avaliar os riscos associados às vulnerabilidades.
+- Acompanhar o estado das correções.
 - Gerar relatórios técnicos de auditoria.
-- Comparar resultados de auditorias anteriores e posteriores às correções.
+- Comparar resultados de auditorias realizadas em diferentes momentos.
 
-## 3. Tipos de Aplicações a Analisar
+## 💻 Aplicações Suportadas
 
-O CyberAudit pretende suportar diferentes tipos de aplicações e projetos:
+O CyberAudit pretende permitir a análise de diferentes tipos de aplicações e projetos.
 
-- **Aplicações Web:** sites, plataformas online e aplicações web.
-- **APIs:** serviços e interfaces de programação, incluindo APIs REST.
-- **Aplicações Desktop:** programas desenvolvidos para Windows, macOS e Linux.
-- **Projetos de Código:** projetos desenvolvidos em linguagens como Python, Java, JavaScript, C#, PHP, entre outras.
+| Tipo | Descrição |
+|---|---|
+| 🌐 Aplicações Web | Sites, plataformas online e aplicações Web. |
+| 🔌 APIs | Serviços e interfaces de programação, incluindo REST APIs. |
+| 🖥️ Aplicações Desktop | Programas desenvolvidos para Windows, macOS e Linux. |
+| 📂 Projetos de Código | Projetos desenvolvidos em Python, Java, JavaScript, C#, PHP, entre outras linguagens. |
 
-A compatibilidade de cada análise dependerá das tecnologias utilizadas e das ferramentas disponíveis.
+A compatibilidade das análises dependerá das tecnologias utilizadas e das ferramentas disponíveis.
 
-## 4. Funcionalidades Previstas
+## ⚙️ Funcionalidades
 
-### 4.1. Gestão de Organizações e Utilizadores
+### 👥 Gestão de Organizações e Utilizadores
 
-A aplicação deverá permitir a gestão de várias organizações, mantendo os respetivos dados separados.
+Gestão de várias organizações, com separação dos respetivos dados.
 
 Estão previstos três níveis de acesso:
 
-- **ADMIN:** gestão de organizações, utilizadores e configurações.
-- **ANALISTA:** criação e execução de auditorias e gestão de vulnerabilidades.
-- **LEITOR:** consulta de informações, auditorias e relatórios, sem permissões de alteração.
+| Perfil | Permissões |
+|---|---|
+| `ADMIN` | Gestão de organizações, utilizadores e configurações. |
+| `ANALISTA` | Criação e execução de auditorias e gestão de vulnerabilidades. |
+| `LEITOR` | Consulta de auditorias, informações e relatórios. |
 
-### 4.2. Autenticação e Segurança
+### 🔐 Autenticação e Segurança
 
-O acesso à aplicação será realizado através de autenticação local por email e palavra-passe.
+- Autenticação local através de email e palavra-passe.
+- Proteção das palavras-passe com Argon2id.
+- Nunca armazenar palavras-passe em texto simples.
+- Configuração inicial da aplicação.
+- Criação da primeira organização e conta de administrador.
 
-As palavras-passe serão armazenadas através de algoritmos de hashing seguros, utilizando Argon2id, nunca sendo guardadas em texto simples.
+### 📁 Gestão e Seleção de Aplicações
 
-No primeiro arranque, será disponibilizado um processo de configuração inicial para a criação da organização e da primeira conta de administrador.
+O utilizador poderá adicionar aplicações através de duas modalidades:
 
-### 4.3. Gestão de Aplicações
+**Seleção local**
+- Selecionar pastas ou ficheiros do computador.
+- Identificar linguagens e tecnologias utilizadas.
+- Analisar código-fonte, ficheiros de configuração e dependências.
 
-Os utilizadores poderão registar aplicações para análise através de duas modalidades:
+**Seleção remota**
+- Introduzir o URL de uma aplicação Web.
+- Introduzir o endereço de uma API.
+- Importar especificações OpenAPI.
 
-**Seleção local:**
-- Seleção de pastas ou ficheiros do computador.
-- Identificação das linguagens e tecnologias utilizadas.
-- Análise do código-fonte, ficheiros de configuração e dependências.
+### 🐛 Gestão de Vulnerabilidades
 
-**Seleção remota:**
-- Introdução do endereço de uma aplicação Web.
-- Introdução do endereço de uma API.
-- Possibilidade de importar especificações OpenAPI.
-
-### 4.4. Motores de Análise de Segurança
-
-O CyberAudit pretende integrar diferentes tipos de análise:
-
-- **SAST (Static Application Security Testing):** análise estática do código-fonte, sem necessidade de executar a aplicação.
-- **DAST (Dynamic Application Security Testing):** análise dinâmica de aplicações em execução.
-- **SCA (Software Composition Analysis):** identificação de vulnerabilidades em bibliotecas e dependências utilizadas pelos projetos.
-- **API Security:** análise de segurança de interfaces de programação.
-- **Configuration Analysis:** identificação de configurações potencialmente inseguras.
-
-A integração de ferramentas externas permitirá aumentar progressivamente a capacidade de análise da aplicação.
-
-### 4.5. Gestão de Vulnerabilidades
-
-As vulnerabilidades identificadas deverão ser apresentadas com informação relevante, incluindo:
+Cada vulnerabilidade poderá apresentar:
 
 - Nome e descrição.
 - Identificador CWE, quando aplicável.
 - Classificação de gravidade.
 - Pontuação CVSS, quando disponível.
-- Componente ou ficheiro afetado.
+- Ficheiro ou componente afetado.
 - Recomendações de correção.
-- Estado de resolução.
-- Responsável pela correção.
+- Responsável pela resolução.
+- Estado atual.
 
-Os estados previstos incluem:
+Estados previstos:
 
-- Por analisar.
-- Confirmada.
-- Por corrigir.
-- Em correção.
-- Resolvida.
-- Risco aceite.
+`Por analisar` · `Confirmada` · `Por corrigir` · `Em correção` · `Resolvida` · `Risco aceite`
 
-### 4.6. Gestão de Riscos
+### 📊 Gestão de Riscos
 
-A aplicação deverá permitir avaliar os riscos associados às vulnerabilidades, considerando a gravidade técnica, a exposição e o impacto potencial para a organização.
+Avaliação dos riscos considerando:
 
-### 4.7. Relatórios e Histórico
+- Gravidade técnica.
+- Exposição da aplicação.
+- Impacto potencial para a organização.
+- Prioridade de resolução.
 
-O CyberAudit deverá disponibilizar:
+### 📄 Relatórios e Histórico
 
 - Histórico de auditorias.
 - Relatórios técnicos.
 - Resumos de vulnerabilidades por gravidade.
 - Comparação entre auditorias.
-- Acompanhamento da evolução da segurança das aplicações.
+- Acompanhamento da evolução da segurança.
+- Identificação de vulnerabilidades corrigidas e ainda existentes.
 
-## 5. Tecnologias a Utilizar
+---
 
-O desenvolvimento será realizado recorrendo às seguintes tecnologias:
+## 🔬 Motores de Análise
+
+O CyberAudit pretende integrar diferentes métodos de análise de segurança.
+
+| Motor | Descrição |
+|---|---|
+| **SAST** | Análise estática do código-fonte, sem executar a aplicação. |
+| **DAST** | Testes de segurança em aplicações em execução. |
+| **SCA** | Identificação de vulnerabilidades em bibliotecas e dependências. |
+| **API Security** | Análise da segurança de APIs e dos seus endpoints. |
+| **Configuration Analysis** | Identificação de configurações potencialmente inseguras. |
+
+A arquitetura modular permitirá adicionar novas ferramentas e métodos de análise ao longo do desenvolvimento.
+
+## 🧰 Ferramentas Integradas
+
+Em vez de desenvolver todos os motores de análise de raiz, o CyberAudit pretende integrar ferramentas especializadas.
+
+| Ferramenta | Utilização |
+|---|---|
+| [SonarQube](https://www.sonarsource.com/products/sonarqube/) | Análise estática de código. |
+| [OWASP ZAP](https://www.zaproxy.org/) | Testes dinâmicos de aplicações Web. |
+| [OWASP Dependency-Check](https://owasp.org/www-project-dependency-check/) | Identificação de dependências vulneráveis. |
+| [Trivy](https://trivy.dev/) | Análise de vulnerabilidades em dependências, imagens e configurações. |
+
+Os resultados serão recolhidos e apresentados numa interface centralizada, facilitando a sua consulta e gestão.
+
+## 🛠️ Tecnologias
+
+As tecnologias previstas para o desenvolvimento são:
 
 | Tecnologia | Finalidade |
 |---|---|
-| Python 3.12 ou superior | Linguagem principal |
-| PySide6 | Desenvolvimento da interface gráfica |
-| SQLite | Base de dados local |
-| Argon2id | Hashing de palavras-passe |
-| Pytest | Testes automáticos |
-| PyInstaller | Criação de executáveis |
-| Git | Controlo de versões |
-| GitHub | Alojamento e gestão do código |
+| **Python 3.12+** | Linguagem principal. |
+| **PySide6** | Desenvolvimento da interface gráfica. |
+| **SQLite** | Base de dados local. |
+| **Argon2id** | Hashing de palavras-passe. |
+| **Pytest** | Testes automáticos. |
+| **PyInstaller** | Criação de executáveis. |
+| **Git** | Controlo de versões. |
+| **GitHub** | Alojamento e gestão do código. |
 
-### Ferramentas de segurança a integrar
+## 🏗️ Arquitetura
 
-Estão previstas integrações com ferramentas já existentes, tais como:
+O CyberAudit será desenvolvido segundo uma arquitetura modular, separando as diferentes responsabilidades da aplicação.
 
-- SonarQube — análise estática de código.
-- OWASP ZAP — análise dinâmica de aplicações Web.
-- OWASP Dependency-Check — identificação de dependências vulneráveis.
-- Trivy — análise de vulnerabilidades em dependências, imagens e configurações.
+| Componente | Responsabilidade |
+|---|---|
+| `UI` | Interface gráfica e interação com o utilizador. |
+| `Models` | Representação dos dados e entidades. |
+| `Services` | Regras e lógica de negócio. |
+| `Repositories` | Comunicação com a base de dados. |
+| `Analyzers` | Coordenação dos motores de análise. |
+| `Integrations` | Integração com ferramentas externas. |
+| `Security` | Autenticação, permissões e proteção dos dados. |
+| `Database` | Inicialização e gestão da base de dados. |
 
-A utilização de cada ferramenta dependerá da compatibilidade com o tipo de aplicação analisada.
+A base de dados SQLite será armazenada localmente, num ficheiro próprio da aplicação, permitindo guardar organizações, utilizadores, aplicações, auditorias e vulnerabilidades.
 
-## 6. Arquitetura da Aplicação
+## 🔒 Segurança
 
-O CyberAudit será desenvolvido segundo uma arquitetura modular, separando a interface gráfica, a lógica de negócio, os motores de análise e o acesso à base de dados.
+A segurança será uma prioridade durante todo o desenvolvimento.
 
-A organização principal do projeto será:
+Serão consideradas as seguintes medidas:
 
-- **Interface gráfica:** interação entre o utilizador e a aplicação.
-- **Services:** implementação das regras e operações da aplicação.
-- **Models:** representação dos dados e entidades.
-- **Repositories:** comunicação com a base de dados.
-- **Analyzers:** coordenação dos diferentes tipos de análise.
-- **Integrations:** comunicação com ferramentas externas.
-- **Security:** autenticação, permissões e proteção dos dados.
-- **Database:** inicialização e gestão da base de dados.
-
-A base de dados SQLite será armazenada localmente, num ficheiro próprio da aplicação, permitindo guardar os dados de organizações, utilizadores, aplicações, auditorias e vulnerabilidades.
-
-## 7. Segurança e Limitações
-
-A segurança será uma preocupação fundamental durante o desenvolvimento.
-
-Serão consideradas medidas como:
-
-- Proteção das palavras-passe através de hashing seguro.
+- Hashing seguro das palavras-passe.
 - Separação dos dados das diferentes organizações.
 - Validação de ficheiros, caminhos e endereços.
 - Utilização de consultas SQL parametrizadas.
 - Registo das operações relevantes.
-- Limitação dos recursos utilizados durante as análises.
+- Limitação dos recursos utilizados nas análises.
 - Isolamento dos processos externos sempre que possível.
 
-As análises dinâmicas serão realizadas exclusivamente em aplicações e sistemas próprios ou para os quais exista autorização explícita.
+**Nota:** As análises dinâmicas serão realizadas exclusivamente em aplicações e sistemas próprios ou para os quais exista autorização explícita.
 
-O CyberAudit não pretende garantir a deteção de todas as vulnerabilidades. Os resultados das ferramentas de análise poderão incluir falsos positivos e deverão ser avaliados antes de serem considerados vulnerabilidades confirmadas.
+Os resultados das ferramentas poderão incluir falsos positivos. Por esse motivo, as vulnerabilidades identificadas deverão ser avaliadas antes de serem consideradas confirmadas.
 
-## 8. Desenvolvimento do Projeto
+O CyberAudit não pretende garantir a deteção de todas as vulnerabilidades existentes numa aplicação.
 
-O desenvolvimento será dividido em várias etapas:
+## 🗺️ Plano de Desenvolvimento
 
-1. Preparação do ambiente de desenvolvimento e estrutura do projeto.
-2. Criação da interface gráfica.
-3. Implementação da autenticação e gestão de utilizadores.
-4. Implementação da base de dados.
-5. Desenvolvimento da gestão de aplicações.
-6. Implementação dos primeiros motores de análise.
-7. Integração de ferramentas externas de segurança.
-8. Desenvolvimento da gestão de vulnerabilidades e riscos.
-9. Criação de relatórios e comparação de auditorias.
-10. Realização de testes, documentação e criação dos executáveis.
+O desenvolvimento será realizado progressivamente, através das seguintes etapas:
 
-A implementação será progressiva, começando pelas funcionalidades essenciais e acrescentando novos módulos ao longo do desenvolvimento.
+| Fase | Desenvolvimento |
+|---|---|
+| 01 | Preparação do ambiente e estrutura do projeto. |
+| 02 | Desenvolvimento da interface gráfica. |
+| 03 | Autenticação e gestão de utilizadores. |
+| 04 | Implementação da base de dados. |
+| 05 | Gestão e seleção de aplicações. |
+| 06 | Desenvolvimento dos primeiros motores de análise. |
+| 07 | Integração de ferramentas externas. |
+| 08 | Gestão de vulnerabilidades e riscos. |
+| 09 | Relatórios e comparação de auditorias. |
+| 10 | Testes, documentação e criação dos executáveis. |
 
-## 9. Resultado Esperado
+## 🚀 Resultado Esperado
 
-Pretende-se desenvolver uma aplicação desktop funcional, capaz de centralizar diferentes processos de auditoria de segurança informática.
+Pretende-se desenvolver uma aplicação desktop capaz de centralizar diferentes processos de auditoria de segurança informática.
 
-O resultado final deverá permitir aos utilizadores selecionar aplicações locais ou remotas, executar análises compatíveis, consultar vulnerabilidades, acompanhar as respetivas correções e gerar relatórios que facilitem a avaliação da segurança dos sistemas.
+O utilizador deverá conseguir selecionar aplicações locais ou remotas, executar análises compatíveis, consultar vulnerabilidades, avaliar riscos, acompanhar correções e gerar relatórios técnicos.
 
-O projeto pretende demonstrar conhecimentos de programação em Python, desenvolvimento de interfaces gráficas, bases de dados, segurança informática, integração de ferramentas externas e desenvolvimento de software.
-
-## 10. Âmbito do Projeto
-
-O CyberAudit será desenvolvido no âmbito da Prova de Aptidão Profissional de 2027.
-
-O projeto será implementado de forma modular e progressiva, permitindo a evolução futura da aplicação através da integração de novas ferramentas, tecnologias e métodos de análise de segurança.
+A arquitetura modular permitirá ainda expandir o CyberAudit futuramente, através da integração de novas ferramentas, linguagens e métodos de análise.
 
 ---
 
-**CyberAudit — Analyze. Assess. Secure.**
-
-*Projeto de desenvolvimento de software e auditoria de segurança informática — PAP 2027.*
+<p align="center">
+  <strong>CyberAudit</strong>
+  <br>
+  Analyze. Assess. Secure.
+  <br><br>
+  Desenvolvido no âmbito da Prova de Aptidão Profissional — 2027.
+</p>
 
 
